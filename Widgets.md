@@ -24,8 +24,10 @@
 
 <h2>Exemplo entretenimento</h2>
 
-![image](https://github.com/abdala-quack/mapaulistaWiki/assets/150259371/f0fb2545-3156-4c09-bb6b-8bbe963da727)
-![image](https://github.com/abdala-quack/mapaulistaWiki/assets/150259371/3f3a8b52-2436-4cfe-8562-3f0be9fea01d)
+![image](https://github.com/abdala-quack/mapaulistaWiki/assets/150259371/b58b1c97-5c62-4448-a166-5db97c71ea47)
+![image](https://github.com/abdala-quack/mapaulistaWiki/assets/150259371/348d3147-8b6e-4a97-a881-c9dc6d5ef1c8)
+![image](https://github.com/abdala-quack/mapaulistaWiki/assets/150259371/6087dc9b-32f8-44f3-832b-5092b48f11b9)
+
 
 
 
